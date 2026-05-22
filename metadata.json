@@ -1,0 +1,11 @@
+{
+  "name": "recollor | Digital Sampling Lab",
+  "description": "AI-powered digital fashion sampling lab for precision color transformation and environment simulation.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Image Editing",
+    "Color Transformation"
+  ]
+}
